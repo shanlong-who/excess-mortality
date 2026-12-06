@@ -99,7 +99,7 @@ async function downloadAssets() {
         try {
           const localUrl = new URL(asset.path, location.href).href;
           const cached = attempt === 0 ? await cache.match(localUrl) : null;
-          const source = asset.mirror && attempt < 2 ? asset.mirror : localUrl;
+          const source = asset.mirror && attempt === 1 ? asset.mirror : localUrl;
           const response = cached || (asset.parts
             ? await downloadParts(asset, controller.signal)
             : await fetch(source, {signal: controller.signal}));

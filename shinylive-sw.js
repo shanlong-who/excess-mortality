@@ -1950,6 +1950,24 @@ self.addEventListener("fetch", function(event) {
     })());
     return;
   }
+  if (useCaching && request.method === "GET" && request.url === new URL("app.json", self.registration.scope).href) {
+    event.respondWith((async () => {
+      const cache = await caches.open(version + cacheName);
+      try {
+        const response = addCoiHeaders(await fetch(request, {cache: "no-cache"}));
+        if (response.ok) {
+          await cache.put(request, response.clone());
+          return response;
+        }
+        return (await cache.match(request)) || response;
+      } catch (error) {
+        const cached = await cache.match(request);
+        if (cached) return cached;
+        throw error;
+      }
+    })());
+    return;
+  }
   if (request.method !== "GET") {
     return;
   }
