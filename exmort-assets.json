@@ -3,8 +3,8 @@
   "assets": [
     {
       "path": "app.json",
-      "bytes": 7365135,
-      "sha256": "042595aca98678aa2b628a362b655a8dce665907bfbc1c93049afb927c04c0cb"
+      "bytes": 7365185,
+      "sha256": "93e3987060ec235d59a925f1b480d027fbb2510c1400afa35f103d5bbf8b0593"
     },
     {
       "path": "shinylive/chunk-JPKZOFRI.js",
