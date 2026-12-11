@@ -1,0 +1,1260 @@
+{
+  "version": "21ec2c1df61e",
+  "assets": [
+    {
+      "path": "app.json",
+      "bytes": 396048,
+      "sha256": "daf33cceab0c1b26df6135462aacc921ac284986295032d39860e819a131645a"
+    },
+    {
+      "path": "shinylive/chunk-FI4MPFYE.js",
+      "bytes": 3293,
+      "sha256": "558702401123201a477940aab10e35bf0e4a6a2c2b66c142cfc07872d17ea29e"
+    },
+    {
+      "path": "shinylive/chunk-TMZQEVO3.js",
+      "bytes": 147808,
+      "sha256": "7da9a0cac73c241797d7705175a15644f53007ce4f1708a06794776ceda7380f"
+    },
+    {
+      "path": "shinylive/shinylive.css",
+      "bytes": 33366,
+      "sha256": "3aaab9a5f62cae4343268471b6f58f53cc7efb4a3175973a115ca459b29ec56c"
+    },
+    {
+      "path": "shinylive/shinylive.js",
+      "bytes": 1624121,
+      "sha256": "cac5a4c4525f32993ae5734dc25814294eeebf683c59501886f44bfdde5c89e8"
+    },
+    {
+      "path": "shinylive/style-resets.css",
+      "bytes": 856,
+      "sha256": "719cacc9ab04a5a1ae5f1c3b51c3aea064c297503b83ce54caa4fb28fea891bb"
+    },
+    {
+      "path": "shinylive/webr/R.js",
+      "bytes": 785856,
+      "sha256": "2161887e3a050baf75ef0fea088142356f8e173b46ea9b2f19f80a773fb5d9ca"
+    },
+    {
+      "path": "shinylive/webr/R.wasm",
+      "bytes": 18062845,
+      "sha256": "5df459fb222d332e358cf08e4019c0e114398579ed8c62242bfcceeda81222ba",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/R.wasm"
+    },
+    {
+      "path": "shinylive/webr/libRblas.so",
+      "bytes": 198205,
+      "sha256": "d831496cc1d1e2748519439a0ea509ba966b56db10d13132db52331a270aac74",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/libRblas.so"
+    },
+    {
+      "path": "shinylive/webr/libRlapack.so",
+      "bytes": 1769888,
+      "sha256": "df8ca333754f0dd95715df437f6e6d633e4ffbff0176bcb11c15fe3e5dd4e387",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/libRlapack.so"
+    },
+    {
+      "path": "shinylive/webr/library.data.gz",
+      "bytes": 15057328,
+      "sha256": "d99bdbb98dbd2d450059b3768c2c24ccff5c2d46caf94f13ee445660fd9e5ac1",
+      "parts": [
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-001.bin",
+          "offset": 0,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-002.bin",
+          "offset": 1048576,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-003.bin",
+          "offset": 2097152,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-004.bin",
+          "offset": 3145728,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-005.bin",
+          "offset": 4194304,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-006.bin",
+          "offset": 5242880,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-007.bin",
+          "offset": 6291456,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-008.bin",
+          "offset": 7340032,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-009.bin",
+          "offset": 8388608,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-010.bin",
+          "offset": 9437184,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-011.bin",
+          "offset": 10485760,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-012.bin",
+          "offset": 11534336,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-013.bin",
+          "offset": 12582912,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-014.bin",
+          "offset": 13631488,
+          "bytes": 1048576
+        },
+        {
+          "path": "shinylive/webr/parts/d99bdbb98dbd/part-015.bin",
+          "offset": 14680064,
+          "bytes": 377264
+        }
+      ]
+    },
+    {
+      "path": "shinylive/webr/library.js.metadata",
+      "bytes": 181616,
+      "sha256": "b7864d6f390d3ee454a0127e5f6b3b01690f7c6cbca45921f868ea05fdb885ca"
+    },
+    {
+      "path": "shinylive/webr/packages/DBI/DBI_1.3.0.tgz",
+      "bytes": 852303,
+      "sha256": "af32e1a3293d49c5460bf62f2eebe1a010c60bcf57c57d94d200623a066730fc",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/DBI_1.3.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/DSIR/DSIR_0.10.0.tgz",
+      "bytes": 372077,
+      "sha256": "fa473ebd824e1132f1d0fa6d2bcb3f7bd42d4daa46f1525e8bd5f845d2a8cbc4",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/DSIR_0.10.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/DT/DT_0.34.0.tgz",
+      "bytes": 1729331,
+      "sha256": "4231c839d567df5629ac0027fb77e8d26b299546318fe661654e25022a46da00",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/DT_0.34.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/ISOweek/ISOweek_0.6-2.tgz",
+      "bytes": 24024,
+      "sha256": "8cb3100e47b1046db9f2a0e962b8e69131fccb2b932323597d07c58f8d696de4",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/ISOweek_0.6-2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/KernSmooth/KernSmooth_2.23-27.tgz",
+      "bytes": 62409,
+      "sha256": "536075a7d3ef72d6f66eaf897fef8ac4f4605343d097f9a7a74d3eb7223a102e",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/KernSmooth_2.23-27.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/Matrix/Matrix_1.7-6.tgz",
+      "bytes": 2934190,
+      "sha256": "a6caf93b993de359eab932fff8ac0c39d7e2f372b885458f0f98051a9be82237",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/Matrix_1.7-6.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/RColorBrewer/RColorBrewer_1.1-3.tgz",
+      "bytes": 26996,
+      "sha256": "cf5564fee1b54d547dd5656afbea17e34d48f74ef97b376e495dd4e223ecafc9",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/RColorBrewer_1.1-3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/S7/S7_0.2.2.tgz",
+      "bytes": 225283,
+      "sha256": "76b7d1dcbab977c592a2d951a07336f509243c34fa0d56f6c2c56f2b71c3aec4",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/S7_0.2.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/askpass/askpass_1.2.1.tgz",
+      "bytes": 17145,
+      "sha256": "b29aac1368da363a2248e76bb8f0e969aeb100f7d593550b0fc2bb40a731329b",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/askpass_1.2.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/backports/backports_1.5.1.tgz",
+      "bytes": 91246,
+      "sha256": "5d69010c0f924e56e2ee1f9caff212ac351b2a00f821f97ca48b2e4c5d926fa8",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/backports_1.5.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/broom/broom_1.0.13.tgz",
+      "bytes": 1428717,
+      "sha256": "5e9c62e1a56a8a20dd80806e9c9771bf741f3097b616d6165458966863b4cfa7",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/broom_1.0.13.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/cellranger/cellranger_1.1.0.tgz",
+      "bytes": 81231,
+      "sha256": "89d210743ff813cecfad50b5c66f7ba696dc216bc6388c9a312b3099faab1872",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/cellranger_1.1.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/class/class_7.3-24.tgz",
+      "bytes": 70979,
+      "sha256": "67bb108516ad2f64d3b00c1ae376d4b13fde1f614f998bdc2097487dcd16ed71",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/class_7.3-24.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/classInt/classInt_0.4-11.tgz",
+      "bytes": 467812,
+      "sha256": "25b4433b70b2120d53ef903016a35de8eaf8660e5d7e7f66a727f8a6d68e22e5",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/classInt_0.4-11.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/corrplot/corrplot_0.95.tgz",
+      "bytes": 3788928,
+      "sha256": "697197fcc4c47eb24039d122840deeae475be193e71477b613cb193501affe3c",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/corrplot_0.95.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/countrycode/countrycode_1.9.0.tgz",
+      "bytes": 1276229,
+      "sha256": "3a1c7694c06a087e75d9fd3629a2f74dfa6d9c19ffaed2ba071a6c943b07466f",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/countrycode_1.9.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/crosstalk/crosstalk_1.2.2.tgz",
+      "bytes": 346096,
+      "sha256": "ee5b94677b013093da3808c9c279736e63dd91caad05faf1c44c66a84a2febdf",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/crosstalk_1.2.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/curl/curl_8.0.0.tgz",
+      "bytes": 2376698,
+      "sha256": "fc3624f2b39738538790820643ecc993766bb6c14c36b84328bb03f7d5eedb27",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/curl_8.0.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/data.table/data.table_1.18.6.1.tgz",
+      "bytes": 2416255,
+      "sha256": "087d1fc68eb220195a2ef746fd6dc980e38087c40e3e61a1dd1c1f389734d9bb",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/data.table_1.18.6.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/dplyr/dplyr_1.2.1.tgz",
+      "bytes": 1130500,
+      "sha256": "58c606c81e4539318c705f6d40a640b4cc9121e60aac3e3632d0029cf6841d08",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/dplyr_1.2.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/e1071/e1071_1.7-17.tgz",
+      "bytes": 447967,
+      "sha256": "771565bae88fbb54b13b56a3ceebd64779631724e6367617f38c0305b3bfc991",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/e1071_1.7-17.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/echarts4r/echarts4r_0.5.0.tgz",
+      "bytes": 2417358,
+      "sha256": "3d4df950d59f572694b54ebd46cb7a9ee40f88c6fb80105b604bdc4f3294ecf4",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/echarts4r_0.5.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/evaluate/evaluate_1.0.5.tgz",
+      "bytes": 72262,
+      "sha256": "78e951393968c4d2298d9ea380bb06ab31f037dc9eaf74fac9b59a77c3801c3c",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/evaluate_1.0.5.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/farver/farver_2.1.2.tgz",
+      "bytes": 1317442,
+      "sha256": "f7555f2c1926f88d431ff1919c81cff48ff6eadc09de4471610312695be6cea8",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/farver_2.1.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/generics/generics_0.1.4.tgz",
+      "bytes": 75687,
+      "sha256": "a9c7ca26beaef02a95fb0c971a9a1a5b8e09db3d99baf17796537d2bf9a396bc",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/generics_0.1.4.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/ggplot2/ggplot2_4.0.3.tgz",
+      "bytes": 7481119,
+      "sha256": "1a299608d88c92d5741666229c1125848e4c210b0624ebd0012af97957976ae6",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/ggplot2_4.0.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/ggrepel/ggrepel_0.9.8.tgz",
+      "bytes": 256959,
+      "sha256": "466f87f331047aed042e52cb0a6a4165462656a525faf790f967b743a7b9af7e",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/ggrepel_0.9.8.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/gtable/gtable_0.3.6.tgz",
+      "bytes": 184798,
+      "sha256": "dae6408ed2ed1d759e50c5fb7e45f81348ff3f4f914cb418ac12bdeaae2ee80b",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/gtable_0.3.6.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/highr/highr_0.12.tgz",
+      "bytes": 30097,
+      "sha256": "007f33651dca953ffa35db7362776aa8a00993c6f3986c46cfdc2e0759581871",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/highr_0.12.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/htmlwidgets/htmlwidgets_1.6.4.tgz",
+      "bytes": 83849,
+      "sha256": "abe7fa9b13a349b06c2811d3f6aa76da33f77478115615ab4c2a5a7fbb879bc0",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/htmlwidgets_1.6.4.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/httr/httr_1.4.9.tgz",
+      "bytes": 293059,
+      "sha256": "695fef0dbb6917e87a8d3f445bcb8b60f6ec73fd1b06abed908d90281f953797",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/httr_1.4.9.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/httr2/httr2_1.3.0.tgz",
+      "bytes": 548313,
+      "sha256": "32f76edafcf6caaef35a9c8dad13275a34b7a0493dfd81f9d759d0ef5c3f1696",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/httr2_1.3.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/isoband/isoband_0.3.0.tgz",
+      "bytes": 1627614,
+      "sha256": "bc7494f286084e8861331256df0f6ab27e519e1797e807ec100db1116d3e7a8e",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/isoband_0.3.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/knitr/knitr_1.52.tgz",
+      "bytes": 777341,
+      "sha256": "7d6a45ce61a39380eae654dbcf1cc79b9a4f4d3d06560e20c08fd017faaf80ac",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/knitr_1.52.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/labeling/labeling_0.4.3.tgz",
+      "bytes": 42861,
+      "sha256": "1d89f92c8b15aee3b4f9c8c6c0e7697f79c515558c274279fddfd03a34a6d63d",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/labeling_0.4.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/lattice/lattice_0.23-1.tgz",
+      "bytes": 1046940,
+      "sha256": "b1f6c45be57330e13595bfeb87550c21e3b09d6ee2a58551c19911d345a72722",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/lattice_0.23-1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/lazyeval/lazyeval_0.2.3.tgz",
+      "bytes": 141949,
+      "sha256": "0a7b5b8c75a5ab7333904dc75e15391491ea92f8a6b0eae5b53e5153d04fc137",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/lazyeval_0.2.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/leaflet.providers/leaflet.providers_3.0.0.tgz",
+      "bytes": 55752,
+      "sha256": "2a53f61d2d01b9c4a2d0978f3197f5338a2760fbc4883f4787a910fb2a9977cd",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/leaflet.providers_3.0.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/leaflet/leaflet_2.2.3.tgz",
+      "bytes": 2219101,
+      "sha256": "9fe900c246d8c4416dc43a1783daf12f8aee79a520ac6e937e46d0d626017155",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/leaflet_2.2.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/lubridate/lubridate_1.9.5.tgz",
+      "bytes": 815509,
+      "sha256": "cc501cff3f730dc8defdd866bb04384bfa43c909a23731320fb5146551a3d558",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/lubridate_1.9.5.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/metadata.rds",
+      "bytes": 4870,
+      "sha256": "a36a10d295a103e22217f67c78d97b11d9b910d17b164006442a8a63d3906f53"
+    },
+    {
+      "path": "shinylive/webr/packages/mgcv/mgcv_1.9-4.tgz",
+      "bytes": 1724694,
+      "sha256": "719ca805aaf34eaf142990bc9d9b81862682950d3b19ed95475212ef8e02c8da",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/mgcv_1.9-4.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/nlme/nlme_3.1-171.tgz",
+      "bytes": 1753155,
+      "sha256": "367d4c9dc2fcff190a7762b0db9a1b694dc3199258934c0be7071449079c552d",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/nlme_3.1-171.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/openssl/openssl_2.4.2.tgz",
+      "bytes": 2388297,
+      "sha256": "406e3506b99a0c18285c907cd60efc856613ce3a2c31d6939b860f3981769211",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/openssl_2.4.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/openxlsx/openxlsx_4.2.9.tgz",
+      "bytes": 1738083,
+      "sha256": "ac2f943a1d9fd725d5248f39ea68e7ec0578501a113bcbe03f0879e6f848841f",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/openxlsx_4.2.9.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/pillar/pillar_1.11.1.tgz",
+      "bytes": 497042,
+      "sha256": "40c9fcfbfd39a0aa3e7ea784b73abcd7a0a1d4677628bb394ab0c56a0aad9be6",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/pillar_1.11.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/pkgconfig/pkgconfig_2.0.3.tgz",
+      "bytes": 18480,
+      "sha256": "fc97bdb16f209e9e79fc8e64234a1bb1263035f5f244ea8b748885b28e3c5d97",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/pkgconfig_2.0.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/plotly/plotly_4.12.1.tgz",
+      "bytes": 3678770,
+      "sha256": "771184a397887c6336f1cb6c35e0f1e8e4c781e0eaad26413b8de7c27044d5da",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/plotly_4.12.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/plyr/plyr_1.8.9.tgz",
+      "bytes": 705053,
+      "sha256": "b93aa9ae9c9ec50447d15fbe43d1f22634aa40a7e0b750006fa7f2210860e5d9",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/plyr_1.8.9.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/png/png_0.1-8.tgz",
+      "bytes": 123445,
+      "sha256": "6c5cbeb16e921b673897053e819ef83113f7052c931498c536a3e772b1fd2cfd",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/png_0.1-8.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/proxy/proxy_0.4-29.tgz",
+      "bytes": 114088,
+      "sha256": "d67027c4526bdad2b7b051394f2a0de5eae4137ce521525a01439e4b1a0b9758",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/proxy_0.4-29.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/purrr/purrr_1.2.2.tgz",
+      "bytes": 447884,
+      "sha256": "bd87e3e08ace87d8d6be7a47f4d2620843f15beb2f6e54f28eb90b1bdbb731e0",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/purrr_1.2.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/raster/raster_3.6-32.tgz",
+      "bytes": 4758461,
+      "sha256": "74e28f3f305e6f1868f41e2d7d0dfec7aee5bed2ca26c980b9ea8654a4e1944d",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/raster_3.6-32.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/readxl/readxl_1.5.0.1.tgz",
+      "bytes": 780114,
+      "sha256": "d8852835d33782ff207ab57bc5c7e73c592a9b57dd88ccf6bc0e368f0c7a1d08",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/readxl_1.5.0.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/rematch/rematch_2.0.0.tgz",
+      "bytes": 16709,
+      "sha256": "7b00c521c0446813a44e016c1df5b74af243272e68c58170b0114c3d49990605",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/rematch_2.0.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/reshape2/reshape2_1.4.5.tgz",
+      "bytes": 85245,
+      "sha256": "df72e0d424f32d9518b382a187da65d78394537eb4fb1fcb2f597429c0d9ea71",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/reshape2_1.4.5.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/rmarkdown/rmarkdown_2.32.tgz",
+      "bytes": 2387326,
+      "sha256": "22a92d75aab2b29dc3a8a9fd11d15ecf1dd08e26ee35b6254d5c00473a597322",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/rmarkdown_2.32.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/rstudioapi/rstudioapi_0.19.0.tgz",
+      "bytes": 314639,
+      "sha256": "039ca736e048e6f53a80d4c8e6e3e0b3da61962bdf0fd9d2a596dc734918d77d",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/rstudioapi_0.19.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/rvest/rvest_1.0.5.tgz",
+      "bytes": 192108,
+      "sha256": "31cd168062cba67f84f0b0fa0218306c9dfbf75fd47eee6ce1226fb5b5aa39ad",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/rvest_1.0.5.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/s2/s2_1.1.7.tgz",
+      "bytes": 2713627,
+      "sha256": "8021274c0a1e3431beb368d7a2199d3210a40b182c7d42dc6d404285e5984f91",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/s2_1.1.7.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/scales/scales_1.4.0.tgz",
+      "bytes": 620880,
+      "sha256": "1e3fd9c44c6bba3ea2911ee8a2ee9a8cf5a47013a2ca6db8862cb10a1512ba96",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/scales_1.4.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/selectr/selectr_0.8-0.tgz",
+      "bytes": 162266,
+      "sha256": "2e08b189707bf27aa0b233f4f7aea44d7d646da5611a59169b3a493f3d22533b",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/selectr_0.8-0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/sf/sf_1.1-3.tgz",
+      "bytes": 15607771,
+      "sha256": "aa58e3eb6f7141d5da91ca18bb1ae063db4e80e3b336ea3de0a230c0f0e7ce5a",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/sf_1.1-3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/shinycssloaders/shinycssloaders_1.1.0.tgz",
+      "bytes": 337132,
+      "sha256": "a68b68cc274f0b6989d94cb69f7cf56be6d2967e43b1027f8a57c3a93c5d71bf",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/shinycssloaders_1.1.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/shinydashboard/shinydashboard_0.7.3.tgz",
+      "bytes": 313214,
+      "sha256": "b0e22524c8adf847b0e540c1b5b78eb7bb84aba0f72bc19a48220fc6dcfe8993",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/shinydashboard_0.7.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/sp/sp_2.2-4.tgz",
+      "bytes": 4964914,
+      "sha256": "d43d966d85d9ad79c693b1d4f8a63e97c8cd9673140360c025bbda144bef718c",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/sp_2.2-4.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/stringi/stringi_1.8.9.tgz",
+      "bytes": 14091735,
+      "sha256": "9dbaf879802701c962215cea056873187e4034ea8aa4d9c3309871c3fa190a1c",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/stringi_1.8.9.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/stringr/stringr_1.6.0.tgz",
+      "bytes": 279560,
+      "sha256": "be6e72ef1c8ddecbf44aa42a7ba7c7a333645e218ab57f92992a8a5b7a4030f3",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/stringr_1.6.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/sys/sys_3.4.3.tgz",
+      "bytes": 33034,
+      "sha256": "03b1e6d701c6ce782417259fac8f48f67870430a19cf187b806a41ff57364909",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/sys_3.4.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/terra/terra_1.9-50.tgz",
+      "bytes": 10443682,
+      "sha256": "fb41d844501c497a7534a0d4d43a6859cddaef0b48c2a8e0546b41503d5ba1da",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/terra_1.9-50.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/tibble/tibble_3.3.1.tgz",
+      "bytes": 534486,
+      "sha256": "b7f65a179045923b66d9e749aac9c9183b32eef1c4b1a7242eb889f07b948578",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/tibble_3.3.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/tidyr/tidyr_1.3.2.tgz",
+      "bytes": 1024746,
+      "sha256": "78ce1111b32640d981f9e5ff92095c7b3d21fb7ef1a39238fb1643f3359ace95",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/tidyr_1.3.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/tidyselect/tidyselect_1.2.1.tgz",
+      "bytes": 166200,
+      "sha256": "df3668720dcce42a097cdef7e92d344dfd069a913647cbc1c0fa19ed0704285b",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/tidyselect_1.2.1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/timechange/timechange_0.4.0.tgz",
+      "bytes": 102429,
+      "sha256": "22bdfaf86e120df672607bbf1db5f481a21d8dae26f1ac6a8817b08c51ec136c",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/timechange_0.4.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/tinytex/tinytex_0.61.tgz",
+      "bytes": 93843,
+      "sha256": "3ebec7f4d56559091a77ad768d6b5c6fa8efe5c093aa4a94bd13c7f9456193be",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/tinytex_0.61.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/units/units_1.0-1.tgz",
+      "bytes": 432826,
+      "sha256": "b965ee9092a7df2e1d1dfa036eeb5eea307e7d8905b28a3e55dd4264b117fc60",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/units_1.0-1.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/utf8/utf8_1.2.6.tgz",
+      "bytes": 120303,
+      "sha256": "51702a5960a8e85bca8a9064c37ec2f006f9f2655b1e8f35b7c6ef18362340c3",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/utf8_1.2.6.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/vctrs/vctrs_0.7.3.tgz",
+      "bytes": 1433335,
+      "sha256": "42cc19d325e7de2160490273d97099049f261e8b6c3e6736391d96e43923798d",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/vctrs_0.7.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/viridisLite/viridisLite_0.4.3.tgz",
+      "bytes": 1295884,
+      "sha256": "cbb327d9e0efe61bfa40ba89c9af3dc05fc5bd76ea69fc485ef3f64fe1785983",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/viridisLite_0.4.3.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/wk/wk_0.9.5.tgz",
+      "bytes": 1525739,
+      "sha256": "6fab00c01a4b6d8defccb59cda8e07d25a8827be7b9a5ac20161d855fba65554",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/wk_0.9.5.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/xfun/xfun_0.61.tgz",
+      "bytes": 434074,
+      "sha256": "62e6499ecbf49a3a2fc7343ac836c91c80f4d6bab5edeaed97fc1450230ff686",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/xfun_0.61.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/xml2/xml2_1.6.0.tgz",
+      "bytes": 474636,
+      "sha256": "3618879568c846e1c4b298604297addf1867c2c461ad13361b623c0352a3ac86",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/xml2_1.6.0.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/yaml/yaml_2.3.12.tgz",
+      "bytes": 88482,
+      "sha256": "027e4bd87fcd16d0ba744dd41c51e2eb711c07d873f6050e65c8daf454d74f13",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/yaml_2.3.12.tgz"
+    },
+    {
+      "path": "shinylive/webr/packages/zip/zip_3.0.2.tgz",
+      "bytes": 147860,
+      "sha256": "a5c6f3048776f37f2df4e2e577c1f427dbc795632972784d504c5b07b405ed6a",
+      "mirror": "https://repo.r-wasm.org/bin/emscripten/contrib/4.6/zip_3.0.2.tgz"
+    },
+    {
+      "path": "shinylive/webr/vfs/etc/fonts/fonts.conf",
+      "bytes": 1089,
+      "sha256": "a93efbf9eec83d72a463f1d52f54043a8afa6ae7cc05609deda73232525e7bc0",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/etc/fonts/fonts.conf"
+    },
+    {
+      "path": "shinylive/webr/vfs/etc/ssl/cert.pem",
+      "bytes": 189462,
+      "sha256": "86a1f3366afac7c6f8ae9f3c779ac221129328c43f0ab2b8817eb2f362a5025c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/etc/ssl/cert.pem"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/base/demo.data.gz",
+      "bytes": 4460,
+      "sha256": "5dc1fc84cb1d61e4d5311b8e01458014dab1c434c2b6d93deca3eaa9b50752e2",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/base/demo.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/base/demo.js.metadata",
+      "bytes": 263,
+      "sha256": "bfc597e88f9b97b8eec9fd36227ef0d079fdf1c32e8bea84c3b1e77fb7a6b05c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/base/demo.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/base/help.data.gz",
+      "bytes": 2633853,
+      "sha256": "7c5dec2357f9e36fa4d348a8fef8477994cd56089009247e5908d918a6fb1a09",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/base/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/base/help.js.metadata",
+      "bytes": 318,
+      "sha256": "a4cc3075fc1bd2bdd4826ee04efa616d569cd7e07886b8c98531a23406fc0a25",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/base/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/base/html.data.gz",
+      "bytes": 20906,
+      "sha256": "1f4e82a2633bf1cc134d3dbc6222003492de2fe207ddecccd6e3ab5d4f46f30c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/base/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/base/html.js.metadata",
+      "bytes": 155,
+      "sha256": "4826bdd7ba15568d7ab5226c92b1d742bcd3f4ce853300f55bf205a5f8e22d02",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/base/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/compiler/help.data.gz",
+      "bytes": 10128,
+      "sha256": "c8e850b5b5e1a04aaf29ef42d50f805473f56c988abcf60ffcb375195f7bcddc",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/compiler/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/compiler/help.js.metadata",
+      "bytes": 304,
+      "sha256": "1afd086c4166f184ec0db0943352c4c5885a33e1b8fb70e537241da712288534",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/compiler/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/compiler/html.data.gz",
+      "bytes": 1227,
+      "sha256": "6d157ac6c76a2f2b15a989ffdbc8c1a465b91811a654aa6fb1573d783109e30c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/compiler/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/compiler/html.js.metadata",
+      "bytes": 147,
+      "sha256": "98d18997c393881d285172dcb2414da928192520af6aba215667f0a93b0da54d",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/compiler/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/datasets/help.data.gz",
+      "bytes": 277806,
+      "sha256": "de58c6303b01b5fe83fca73a5d205e7448ffa16a56cf0a1086d776fdc60bb4dd",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/datasets/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/datasets/help.js.metadata",
+      "bytes": 316,
+      "sha256": "a5cb9f65838dad1ad72e662675d28dafb75b8769c02d9537fac7569a295b7c16",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/datasets/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/datasets/html.data.gz",
+      "bytes": 4458,
+      "sha256": "6f1eb6811cd3432e9764e75b0d418e3ed2455835a58f725ba18d0b2b8e1ed94d",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/datasets/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/datasets/html.js.metadata",
+      "bytes": 151,
+      "sha256": "c9c5e5bafee1c03be04d2867f44923e0fa74791bbc51ccbb8d3ff5579bb5e211",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/datasets/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/afm.data.gz",
+      "bytes": 953823,
+      "sha256": "bb0d88c8492ba397470152d6d90d82e055092dad73e1e864fe6b2ebf0b2bd52a",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/afm.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/afm.js.metadata",
+      "bytes": 6816,
+      "sha256": "3e88061dfecc14c6cd1386be85d4fef59fe1f964312db41903e471ed74e7cf02",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/afm.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/demo.data.gz",
+      "bytes": 2513,
+      "sha256": "89433796693b081e65e8ae3214f4b8823c564a2fe8bf0f900956adf55fb16f2c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/demo.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/demo.js.metadata",
+      "bytes": 149,
+      "sha256": "2a51924eaee18cbe41bfe8f11ae70f083748d97ef5cbbb77bd3c3a133eaad471",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/demo.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/enc.data.gz",
+      "bytes": 4263,
+      "sha256": "73fcd21310a54e033f151f6c887001c55d348ff26e2e4d32a0be0ad48c3a4fd7",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/enc.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/enc.js.metadata",
+      "bytes": 960,
+      "sha256": "fd6fb479b499da19fe442318ac147bdda2557a087ff19acda5a220fbe6686617",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/enc.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/fonts.data.gz",
+      "bytes": 273155,
+      "sha256": "4dca57d1a4a8b8ab530fa67b019193e6b3457d4066506a67284179f58bb50a72",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/fonts.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/fonts.js.metadata",
+      "bytes": 352,
+      "sha256": "a59f1e81fa5a21f6b6fb91b6a51ad9944cff3283d5891c9427a3702573b6d65c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/fonts.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/help.data.gz",
+      "bytes": 447385,
+      "sha256": "cd5bb1d9e3da614ecfd34d493b5370c98e3e3e93dd625fac1f753c6c6a67d3a0",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/help.js.metadata",
+      "bytes": 318,
+      "sha256": "c639cb7c72cac13497dc29f0147f311a5206c9dc249885b0e2d11daa44e00106",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/html.data.gz",
+      "bytes": 4188,
+      "sha256": "de1205804774e7d7db07966467a2d0ea66734550583ad4549935d4356cffd9bb",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/html.js.metadata",
+      "bytes": 151,
+      "sha256": "3a2b36bad1509df1912e194322e133c7f362ae7cade8c178e9fbfe88da0a0c83",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/libs.data.gz",
+      "bytes": 1643930,
+      "sha256": "558a09f14c830848510b6279c1141802d392fe2d0aaf66eca174faa03dc7bb1d",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/libs.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grDevices/libs.js.metadata",
+      "bytes": 103,
+      "sha256": "f4b2da4dd2f93011eaa259f8dddc23c63dd144fecc8322fab7885341952e2b7b",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grDevices/libs.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/graphics/demo.data.gz",
+      "bytes": 13086,
+      "sha256": "3e60f0210cb48d0c40a8c56436af980e2a71f0016ea66b7d95f1932ffea24762",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/graphics/demo.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/graphics/demo.js.metadata",
+      "bytes": 359,
+      "sha256": "1128fef779f40452d0dd2b27b3974175fb4a341c3418d953d8b33540575117fd",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/graphics/demo.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/graphics/help.data.gz",
+      "bytes": 562908,
+      "sha256": "8522582e2b3a3577c24f174bcccc7d75bebb9128131157d7b3712d28255baf71",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/graphics/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/graphics/help.js.metadata",
+      "bytes": 720,
+      "sha256": "f389834ad81b4db9bb4e8e89c254bb8c886da36b5c458cd661a1a4d5710809f1",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/graphics/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/graphics/html.data.gz",
+      "bytes": 2982,
+      "sha256": "99d1c6a3224b704237d427057549a1a9b863033bbf2e8c086fc6e200553621bb",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/graphics/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/graphics/html.js.metadata",
+      "bytes": 151,
+      "sha256": "bb82dd2024e800abf3d390c3f21f44e189ebe3df567a0de974e95206f7edef7d",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/graphics/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grid/help.data.gz",
+      "bytes": 341560,
+      "sha256": "3d8a87877c069f47a6ffc590043975e26d26b112addd7bcabdcab576f7a9c74e",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grid/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grid/help.js.metadata",
+      "bytes": 308,
+      "sha256": "66a56f27efa45f11c3fe20b63215761527a18014531159bc7d1af159d9bf0a87",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grid/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grid/html.data.gz",
+      "bytes": 4928,
+      "sha256": "8ab236a697ca624dd74b1fce1eab0852e8d6fcab4e441ec09fe57e56849b77d1",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grid/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/grid/html.js.metadata",
+      "bytes": 151,
+      "sha256": "3d28487a22ea049d3c6329a9cebb0d310e3d4206647a517cb40ab21bc5662e1d",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/grid/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/methods/help.data.gz",
+      "bytes": 559755,
+      "sha256": "d727dc6b7422dedf18caf153144c78b6e2966d7a5a42c4c9f6f6cf16a8a0683e",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/methods/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/methods/help.js.metadata",
+      "bytes": 318,
+      "sha256": "f8803bd5a9ceffbdf2857cba27d965f380a97801f97b51d300ac39ee239c5056",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/methods/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/methods/html.data.gz",
+      "bytes": 5267,
+      "sha256": "12cbbb4eb9d878d130a0713e1ad24a4a5a1dbe5b623347a838c4d9d7f334b0bd",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/methods/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/methods/html.js.metadata",
+      "bytes": 151,
+      "sha256": "a63e96038c66042226f488d3ac8f54cbea74bda22febf593965e2bede552c73a",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/methods/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/parallel.data.gz",
+      "bytes": 349042,
+      "sha256": "25256757440bb6dd77b2cbdd5668b85aed5d2b8ebae58d039408f1d8b4fe5b95",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/parallel.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/parallel.js.metadata",
+      "bytes": 1238,
+      "sha256": "82f79a072159d48f4c9d2b984ee7660c7c15327d14534d9e89b3271268b0a768",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/parallel.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/splines/help.data.gz",
+      "bytes": 44264,
+      "sha256": "019301cba92c42cb85448f37a081e09f13684a2d62bc28122b6d2832a8666da5",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/splines/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/splines/help.js.metadata",
+      "bytes": 302,
+      "sha256": "6c6e828305347cb9bc7c1cba42a2d4a60509f95f4375919b8d7143b602b4e862",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/splines/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/splines/html.data.gz",
+      "bytes": 1550,
+      "sha256": "1f35815050129826f06bb9c71377ef98745648e028702ed326d56dee2288c2df",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/splines/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/splines/html.js.metadata",
+      "bytes": 147,
+      "sha256": "55921a910bdb3d7cb2d2db24dff9e57ddbe4d5670fc54c3ce0c70da6112d6cef",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/splines/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats/demo.data.gz",
+      "bytes": 4061,
+      "sha256": "761adcd4b49ca859057e1a96774308a5fd3b6f35e00d2dac6d17731ee91f5050",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats/demo.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats/demo.js.metadata",
+      "bytes": 241,
+      "sha256": "7e537450a6855a02f5491cf22f48abed526bb1d4d2fd15d3e34725ab3667db5f",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats/demo.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats/help.data.gz",
+      "bytes": 1843548,
+      "sha256": "8fa48d1e3803dd508e24bde959313a24fa91ebe73f779272c6aca31ed6134a33",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats/help.js.metadata",
+      "bytes": 316,
+      "sha256": "84619108c7ab023343c1e5e95d5979fccf426e43080c7fd90672f44ab3653ea0",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats/html.data.gz",
+      "bytes": 11358,
+      "sha256": "4e14ef0067001e22cb25167c7f51cf665ce89f16fe6d80c1c4121075bff5520a",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats/html.js.metadata",
+      "bytes": 151,
+      "sha256": "9ea60d805483f4ebfb197957da1c7c360a00c92d4b33fcc7fda42f9ee626cd7d",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats4/help.data.gz",
+      "bytes": 37560,
+      "sha256": "8a18b51cbfe3991f3f33be831bc7a7b2676f62c4a012bff73450afde182b159f",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats4/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats4/help.js.metadata",
+      "bytes": 304,
+      "sha256": "a03f6116d3f6703f88f9209864709946362e51cbf328c14d3c9c7e3d39a40d4e",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats4/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats4/html.data.gz",
+      "bytes": 1522,
+      "sha256": "eab7a939a8d57c5792e98a13b94222d29b43f2fbc4e0b4d449e6fad96f401da5",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats4/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/stats4/html.js.metadata",
+      "bytes": 147,
+      "sha256": "c34ccf9f0de1ad19d6aea15b3f56e6f65c8967bd8c9a9e39461788daa5c1d15e",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/stats4/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tcltk.data.gz",
+      "bytes": 132160,
+      "sha256": "fd62d4cf44534ca784cbc0ab26e65eb1c6f882269709fced5a1ac459f8550026",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tcltk.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tcltk.js.metadata",
+      "bytes": 2019,
+      "sha256": "785dc003a43233094a6845f5804fa097fb680ccae0c0aad6fd0784e9582f0ab9",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tcltk.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tools/help.data.gz",
+      "bytes": 324132,
+      "sha256": "4ad0e607507c22a91860857865192a7b560270168f3be8c75d9394c5689364d8",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tools/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tools/help.js.metadata",
+      "bytes": 306,
+      "sha256": "761f3e2cd8ecc194410a039da7fa7565a68b17c8b271306e927c0f8b4d0eef27",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tools/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tools/html.data.gz",
+      "bytes": 4307,
+      "sha256": "13242d7e18ab7412609925428c651e07615146a78137e1bc7f117d1add62e47f",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tools/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tools/html.js.metadata",
+      "bytes": 151,
+      "sha256": "d93471df33f8c83582f3c217fdaad9c0947996bc87c19e2261828e01bcb668c3",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tools/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tools/misc.data.gz",
+      "bytes": 3724,
+      "sha256": "7042f04844026fbc281f4789abf8ac5bf0751d1ce70bb602a8db8d60f2ac68cf",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tools/misc.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/tools/misc.js.metadata",
+      "bytes": 142,
+      "sha256": "5c6bd36201d2f620052f3ba437224496ea98919a8a05dcee6b44aa99547eb5a6",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/tools/misc.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/translations.data.gz",
+      "bytes": 3061528,
+      "sha256": "c8cac5071b8691cb1c960389b370b5007c5b8df752d98a5860bce505c234b9c2",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/translations.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/translations.js.metadata",
+      "bytes": 35184,
+      "sha256": "f62b1fa37f7cdff9aa0c9b7046366254411b7df6bb35d2017cbb531fd6ee3d4a",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/translations.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/translations/DESCRIPTION",
+      "bytes": 238,
+      "sha256": "ba7da3ac60466f5f466c4f706f50bcafbb924f94b0888d333bb410451b41afd2",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/translations/DESCRIPTION"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/utils/help.data.gz",
+      "bytes": 894372,
+      "sha256": "be06c8a1d69d4b0b82b09afc24ade14fe0afd68053c19f87af1f6d17d9842cbf",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/utils/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/utils/help.js.metadata",
+      "bytes": 310,
+      "sha256": "7bbdaa8dd24135fa73ec05ef1120e94f50bca25fcef31244a3ba3d51dd0c4478",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/utils/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/utils/html.data.gz",
+      "bytes": 7240,
+      "sha256": "33f6fe57dad92319af190f3ea06ee79104e850c86043cc45c11c7513de9cc066",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/utils/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/utils/html.js.metadata",
+      "bytes": 151,
+      "sha256": "9237b38d0bb9cd04c6f305f9b69b7d06b2dcaf982050e3d3e374e6cdfe0706a1",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/utils/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/utils/misc.data.gz",
+      "bytes": 161,
+      "sha256": "33ddc6d1a7b594c7d0824dc12aa15cfce859b66b9d7134c228ee349b48027b56",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/utils/misc.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/utils/misc.js.metadata",
+      "bytes": 142,
+      "sha256": "7e248a6c0ce276772fe22eb83d49128393be9e674e322ab0ce57905e83e6709b",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/utils/misc.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/webr/help.data.gz",
+      "bytes": 57381,
+      "sha256": "13f814b4ca4b8ad4ae07f43a5e09ed90274233d8758a3c5ec0e6dac3ba56799c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/webr/help.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/webr/help.js.metadata",
+      "bytes": 357,
+      "sha256": "bbec147dbb13908d360940507e158e7507cda52f169f365821dcdc3414513794",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/webr/help.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/webr/html.data.gz",
+      "bytes": 1696,
+      "sha256": "e16b557a8417ec2bfb11c3a03ab8b28638464217877ad6bdd26f45263a14cb79",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/webr/html.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/library/webr/html.js.metadata",
+      "bytes": 147,
+      "sha256": "820fc44428d2f719881725341ba13650436e989c53191e2d6da1f2493f7ea131",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/library/webr/html.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/share.data.gz",
+      "bytes": 380353,
+      "sha256": "79258e504395be06aefa3d9ed482bcd9c26efb27791a243f851ead183ac28d41",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/share.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/lib/R/share.js.metadata",
+      "bytes": 46073,
+      "sha256": "3ccaab3b787ae8e377bb56fad19764772e6f1ddf90d47f10fbaef58921c7e9e2",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/lib/R/share.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSans-Bold.ttf",
+      "bytes": 432376,
+      "sha256": "87cb2d84472a7d66da659ee47b6cdb9552326e8c128245231f191b6ac72529d9",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSans-Bold.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSans-BoldItalic.ttf",
+      "bytes": 441936,
+      "sha256": "3d367743f371f28671d2764e911a53d7c20ec9b6aa8791d059e7090389fc52a5",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSans-BoldItalic.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf",
+      "bytes": 446880,
+      "sha256": "678288f868807d4d64a6f3b51466871d117d915780381ce9d0ed4b3bcbd06d37",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSans-Italic.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf",
+      "bytes": 431364,
+      "sha256": "f3961a9cde016d41a4879aecda1474d3a36d6bf54fa0e4643de029cc2248b0e8",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSans-Regular.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Bold.ttf",
+      "bytes": 387484,
+      "sha256": "1100772b2f79c102402a1011df5e2226517d0f40ac553a25fb12fdbad8c11b85",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSansMono-Bold.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Regular.ttf",
+      "bytes": 388660,
+      "sha256": "87f8ce0522a6c99b743ee5fc75b4073cfdd575639119672828b7b9944b65b4f4",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSansMono-Regular.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSerif-Bold.ttf",
+      "bytes": 481892,
+      "sha256": "24ad531e6b05ddad8c3d89572d2c93eb86a6b74e652ce7ee3c3e171de68e84c3",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSerif-Bold.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSerif-BoldItalic.ttf",
+      "bytes": 513280,
+      "sha256": "1bc4f86502eaa368718f6192bee022ea9a703d5af1c18b7d291212657b63074a",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSerif-BoldItalic.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSerif-Italic.ttf",
+      "bytes": 513428,
+      "sha256": "c4b3c971741ecdb40f5a443bce754e8fe91efe761b6ea10c92be7c3597cdadc4",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSerif-Italic.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSerif-Regular.ttf",
+      "bytes": 482540,
+      "sha256": "a15cfbbc1539d707115111d672d590a3d70d4f74b4c0a315956da20ae19a14e1",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/fonts/NotoSerif-Regular.ttf"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/gdal.data.gz",
+      "bytes": 348461,
+      "sha256": "8adcaf12f15dabb964cb3363defa02bdc9e730a17b10460946944885bcf699af",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/gdal.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/gdal.js.metadata",
+      "bytes": 10206,
+      "sha256": "de403ded38013ab57931a862d14bcdc33b09997c70de1587ec6719f94360ab25",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/gdal.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/proj.data.gz",
+      "bytes": 1705325,
+      "sha256": "14e3893991c408324d43605abbe6c4cae18607fe27655e78654bec4565799e13",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/proj.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/proj.js.metadata",
+      "bytes": 857,
+      "sha256": "adc4c33a8c963b5059402a2132c59811016cc9c48286b6bd43e68b347a5f4c0c",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/proj.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/udunits.data.gz",
+      "bytes": 16775,
+      "sha256": "fc1de0c9cb5c827fef22ed148ffc28eab70a99d3cc9aa9990e37aaf38e5c1757",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/udunits.data.gz"
+    },
+    {
+      "path": "shinylive/webr/vfs/usr/share/udunits.js.metadata",
+      "bytes": 424,
+      "sha256": "9f8ac349f1d68c23e4d2a4790e328ab3ecc38cd84ef993592170b7d19ef1b6a6",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/usr/share/udunits.js.metadata"
+    },
+    {
+      "path": "shinylive/webr/vfs/var/cache/fontconfig/3830d5c3ddfd5cd38a049b759396e72e-le32d8.cache-9",
+      "bytes": 16008,
+      "sha256": "48cd35d8c3d7a4456f05bbf3c10bac83de082d354b2ec02c8a80e325ac3f0839",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/var/cache/fontconfig/3830d5c3ddfd5cd38a049b759396e72e-le32d8.cache-9"
+    },
+    {
+      "path": "shinylive/webr/vfs/var/cache/fontconfig/CACHEDIR.TAG",
+      "bytes": 200,
+      "sha256": "05e7633fb31bf1f6f8d89020c16b9f24587fdf7638e951c9745b192f5fc3b682",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/vfs/var/cache/fontconfig/CACHEDIR.TAG"
+    },
+    {
+      "path": "shinylive/webr/webr-worker.js",
+      "bytes": 134029,
+      "sha256": "c64282f5e15b51ef473e26548203313f868208c8988b2c7bdfc22c5730de418b",
+      "mirror": "https://webr.r-wasm.org/v0.6.0/webr-worker.js"
+    }
+  ]
+}
