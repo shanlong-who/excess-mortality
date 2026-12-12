@@ -139,28 +139,30 @@ async function downloadAssets() {
 }
 
 // Chrome can bypass the Shinylive service worker for a direct download.
-// Fetch the PDF in the app frame, then save it from a local object URL.
-function enablePlotDownloads(doc) {
+// Fetch the file in the app frame, then save it from a local object URL.
+function enableAppDownloads(doc) {
   doc.addEventListener("click", async event => {
-    const link = event.target.closest("a.shiny-download-link[id^='plot_'][href]");
+    const link = event.target.closest("a.shiny-download-link[href]:is([id^='plot_'],[id^='data_process_mod-'],[id^='model_summary_mod-'])");
     if (!link || !link.getAttribute("href")?.includes("/download/")) return;
     event.preventDefault();
     if (link.hasAttribute("aria-busy")) return;
     link.setAttribute("aria-busy", "true");
     try {
       const response = await doc.defaultView.fetch(link.href);
-      if (!response.ok) throw new Error("PDF request failed");
+      if (!response.ok) throw new Error("Download failed");
       const file = await response.blob();
-      if (await file.slice(0, 4).text() !== "%PDF") throw new Error("Invalid PDF");
+      const plot = link.id.startsWith("plot_");
+      const signature = plot ? "%PDF" : "PK";
+      if (await file.slice(0, signature.length).text() !== signature) throw new Error("Unexpected file type");
       const header = response.headers.get("Content-Disposition") || "";
       const save = doc.createElement("a");
-      save.download = header.match(/filename="([^"]+\.pdf)"/i)?.[1] || "Plot.pdf";
+      save.download = header.match(/filename="([^"]+\.(?:pdf|xlsx))"/i)?.[1] || (plot ? "Plot.pdf" : "Data.xlsx");
       save.href = URL.createObjectURL(file);
       save.click();
       setTimeout(() => URL.revokeObjectURL(save.href), 60000);
     } catch (error) {
       console.error(error);
-      doc.defaultView.Shiny.showNotification("Could not save the chart. Please try again.", {type: "error"});
+      doc.defaultView.Shiny.showNotification("Could not save the file. Please try again.", {type: "error"});
     } finally {
       link.removeAttribute("aria-busy");
     }
@@ -179,7 +181,7 @@ async function launchApp() {
       const frame = document.querySelector("#root iframe");
       if (frame?.contentDocument?.querySelector(".navbar")) {
         clearInterval(timer);
-        enablePlotDownloads(frame.contentDocument);
+        enableAppDownloads(frame.contentDocument);
         document.getElementById("startup").remove();
         resolve();
       } else if (performance.now() - started > 180000) {
