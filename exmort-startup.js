@@ -138,6 +138,35 @@ async function downloadAssets() {
   await Promise.all(Array.from({length: 6}, download));
 }
 
+// Chrome can bypass the Shinylive service worker for a direct download.
+// Fetch the PDF in the app frame, then save it from a local object URL.
+function enablePlotDownloads(doc) {
+  doc.addEventListener("click", async event => {
+    const link = event.target.closest("a.shiny-download-link[id^='plot_'][href]");
+    if (!link || !link.getAttribute("href")?.includes("/download/")) return;
+    event.preventDefault();
+    if (link.hasAttribute("aria-busy")) return;
+    link.setAttribute("aria-busy", "true");
+    try {
+      const response = await doc.defaultView.fetch(link.href);
+      if (!response.ok) throw new Error("PDF request failed");
+      const file = await response.blob();
+      if (await file.slice(0, 4).text() !== "%PDF") throw new Error("Invalid PDF");
+      const header = response.headers.get("Content-Disposition") || "";
+      const save = doc.createElement("a");
+      save.download = header.match(/filename="([^"]+\.pdf)"/i)?.[1] || "Plot.pdf";
+      save.href = URL.createObjectURL(file);
+      save.click();
+      setTimeout(() => URL.revokeObjectURL(save.href), 60000);
+    } catch (error) {
+      console.error(error);
+      doc.defaultView.Shiny.showNotification("Could not save the chart. Please try again.", {type: "error"});
+    } finally {
+      link.removeAttribute("aria-busy");
+    }
+  });
+}
+
 async function launchApp() {
   status.textContent = "Starting R and loading the calculator...";
   detail.textContent = "All app files are ready. The calculator runs inside your browser.";
@@ -150,6 +179,7 @@ async function launchApp() {
       const frame = document.querySelector("#root iframe");
       if (frame?.contentDocument?.querySelector(".navbar")) {
         clearInterval(timer);
+        enablePlotDownloads(frame.contentDocument);
         document.getElementById("startup").remove();
         resolve();
       } else if (performance.now() - started > 180000) {
